@@ -1,0 +1,5 @@
+{
+  "name": "Rifa2",
+  "description": "Gestión de rifa de 200 números con soporte para múltiples vendedores (simulado), sorteo automático y generación de historias de ganadores con IA.",
+  "requestFramePermissions": []
+}
